@@ -120,7 +120,6 @@ h2 { font-size: clamp(32px, 4vw, 50px); }
 .steps h3 { font-size: 22px; }
 .steps p { margin: 0; color: var(--muted); font-weight: 600; }
 .steps .btn { margin-top: auto; }
-#tester .note { margin: 26px 0 0; color: var(--muted); font-size: 16px; max-width: 52em; }
 @media (max-width: 900px) { .steps { grid-template-columns: 1fr; } .steps .btn { width: 100%; } }
 .plus .note { margin: 28px 0 0; color: #E9DCCB; font-size: 16px; max-width: 52em; }
 .plus .actions { margin-top: 32px; }
@@ -175,6 +174,10 @@ footer span { color: var(--muted); margin-right: auto; }
   .card--plus .prices { grid-template-columns: 1fr; }
   .brand span { display: none; }
 }
+@media (max-width: 380px) {
+  .top .btn--small { padding: 8px 14px; font-size: 15px; white-space: nowrap; }
+  .top .btn--small svg { display: none; }
+}
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
   html { scroll-behavior: auto; }
@@ -190,10 +193,9 @@ footer span { color: var(--muted); margin-right: auto; }
       <a href="#sveglia">La sveglia</a>
       <a href="#animali">Animali</a>
       <a href="#plus">Plus</a>
-      <a href="#tester">Tester</a>
       <a href="#privacy">Informativa privacy</a>
     </nav>
-    <a class="btn btn--small btn--main" href="#tester">Diventa tester</a>
+    <a class="btn btn--small btn--main" href="https://play.google.com/store/apps/details?id=it.mirkodls.tatazampa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Scarica su Google Play</a>
   </div>
 </header>
 
@@ -204,7 +206,7 @@ footer span { color: var(--muted); margin-right: auto; }
       <h1>Sveglie per farmaci e pappa di cani e gatti</h1>
       <p class="lede">TataZampa suona come una sveglia vera all'ora giusta, anche a telefono bloccato, e ti mostra la foto dell'animale, cosa dare e quanto.</p>
       <div class="actions">
-        <a class="btn btn--main" href="#tester">Diventa tester</a>
+        <a class="btn btn--main" href="https://play.google.com/store/apps/details?id=it.mirkodls.tatazampa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Scarica su Google Play</a>
         <a class="btn" href="#plus">Vedi cosa aggiunge Plus</a>
       </div>
       <ul class="facts">
@@ -218,20 +220,6 @@ footer span { color: var(--muted); margin-right: auto; }
       <span class="ring" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#33282A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8" fill="#FFC94A"/><path d="M10.3 20a1.9 1.9 0 0 0 3.4 0"/></svg></span>
       <div class="phone"><img src="img/sveglia.webp" width="620" height="1328" alt="Schermata della sveglia di TataZampa: Rex, pastiglia cuore, 1 pastiglia, tasto FATTO da tenere premuto e tasto Rimanda 5 minuti" fetchpriority="high"></div>
     </div>
-  </div>
-</section>
-
-<!-- Test chiuso: quando l'app è pubblica su Google Play, i bottoni "Diventa tester" tornano a https://play.google.com/store/apps/details?id=it.mirkodls.tatazampa e questa sezione si toglie. -->
-<section class="band" id="tester" style="background: var(--rose); border-block: var(--line)">
-  <div class="wrap">
-    <h2>TataZampa è in prova su Google Play</h2>
-    <p class="lede">Per ora l'app si installa solo da tester, in Italia. Entrare è gratis: servono un account Google e due minuti.</p>
-    <ol class="steps">
-      <li><h3>Entra nel gruppo tester</h3><p>Apri il gruppo TataZampa Tester con il tuo account Google e premi «Partecipa al gruppo».</p><a class="btn" href="https://groups.google.com/g/tatazampa-tester?hl=it">Apri il gruppo tester</a></li>
-      <li><h3>Diventa tester su Google Play</h3><p>Con lo stesso account apri la pagina di prova e premi «Diventa un tester».</p><a class="btn btn--main" href="https://play.google.com/apps/testing/it.mirkodls.tatazampa?hl=it">Apri la pagina di prova</a></li>
-      <li><h3>Installa TataZampa</h3><p>Dalla stessa pagina vai al Play Store e premi Installa. Se il Play Store dice «Elemento non trovato», controlla di usare lo stesso account del gruppo.</p></li>
-    </ol>
-    <p class="note">Hai già una vecchia TataZampa installata da file APK? Prima salva i profili (Impostazioni, Profili, Condividi i miei profili, Invia a te stesso), poi disinstallala e installa quella del Play Store.</p>
   </div>
 </section>
 
@@ -302,7 +290,7 @@ footer span { color: var(--muted); margin-right: auto; }
       </div>
     </div>
     <p class="note">Il Plus non si può ancora comprare. Puoi prenotarlo dall'app: non paghi niente e, quando arriva, per te c'è un'offerta di lancio. Quando arriva, PDF completo, documenti e voce tornano nel Plus: quello che hai già fatto resta. Le sveglie suonano sempre, anche senza Plus. Dettagli nei <a href="termini.html" style="color:#fff">termini d'uso</a>.</p>
-    <div class="actions"><a class="btn btn--main" href="#tester">Diventa tester</a></div>
+    <div class="actions"><a class="btn btn--main" href="https://play.google.com/store/apps/details?id=it.mirkodls.tatazampa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Scarica su Google Play</a></div>
   </div>
 </section>
 
@@ -323,7 +311,7 @@ footer span { color: var(--muted); margin-right: auto; }
     <img src="icon.png" alt="" width="112" height="112" loading="lazy">
     <h2>La prossima dose la ricorda TataZampa</h2>
     <p class="lede">In italiano e in inglese, gratis su Android. Non sostituisce il veterinario: segui sempre le sue indicazioni su farmaci e dosi.</p>
-    <a class="btn btn--main" href="#tester">Diventa tester</a>
+    <a class="btn btn--main" href="https://play.google.com/store/apps/details?id=it.mirkodls.tatazampa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Scarica su Google Play</a>
   </div>
 </section>
 
