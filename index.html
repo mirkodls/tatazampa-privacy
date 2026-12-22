@@ -99,6 +99,7 @@ h2 { font-size: clamp(32px, 4vw, 50px); }
 .plus { background: var(--ink); color: var(--bg); }
 .plus .lede { color: #E9DCCB; }
 .plus h2 { color: #fff; max-width: 15em; }
+.plus :focus-visible { outline-color: #fff; }
 .plus .btn { box-shadow: 0 5px 0 #000; }
 .plus .btn:hover { box-shadow: 0 7px 0 #000; }
 .plus .btn:active { box-shadow: 0 1px 0 #000; }
@@ -188,7 +189,7 @@ footer span { color: var(--muted); margin-right: auto; }
 <a class="skip" href="#inizio">Vai al contenuto</a>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#inizio"><img src="icon.png" alt="" width="40" height="40"><span>TataZampa</span></a>
+    <a class="brand" href="#inizio" aria-label="TataZampa"><img src="icon.png" alt="" width="40" height="40"><span>TataZampa</span></a>
     <nav aria-label="Pagina">
       <a href="#sveglia">La sveglia</a>
       <a href="#animali">Animali</a>
